@@ -1,0 +1,16 @@
+.built
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.sqlite
+*.db
+.DS_Store
+.env
